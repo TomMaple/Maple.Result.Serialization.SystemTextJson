@@ -84,6 +84,14 @@ jobs:
         languages: csharp
         build-mode: manual
         queries: security-and-quality
+        # Not run: the code keeps foreach loops that skip items with continue, or that map the iteration variable,
+        # instead of Where and Select, so these suggestions were always dismissed.
+        config: |
+          query-filters:
+            - exclude:
+                id: cs/linq/missed-select
+            - exclude:
+                id: cs/linq/missed-where
 
     - name: Build
       run: dotnet build src/Maple.Result.Serialization.SystemTextJson/Maple.Result.Serialization.SystemTextJson.csproj --configuration Release
