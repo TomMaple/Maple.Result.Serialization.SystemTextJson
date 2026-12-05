@@ -44,7 +44,7 @@
 
   <!-- A release candidate until Maple.Result 3.0.0 is on nuget.org. -->
   <ItemGroup>
-    <PackageReference Include="Maple.Result" Version="3.0.0-rc.2" />
+    <PackageReference Include="Maple.Result" Version="3.0.0-rc.3" />
   </ItemGroup>
 
   <ItemGroup>
