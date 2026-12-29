@@ -49,8 +49,8 @@
       },
       "Maple.Result": {
         "type": "Transitive",
-        "resolved": "3.0.0-rc.2",
-        "contentHash": "Wbs5OtLooSZOwfCWqGDRKXw/W8bSvlpyLZ6tbWObKHACwRaVkHP21LFmUlsf5yujRqKFKffZlPNcbLW9GX682g=="
+        "resolved": "3.0.0-rc.5",
+        "contentHash": "L5TY4NDITVjVCebpEFyYbD/pt9MsemN/EJa8g349+BZjWAzNnMFuVK/pNj6zcsJHoHmdVf11jlIcyacBWEd/OA=="
       },
       "Microsoft.ApplicationInsights": {
         "type": "Transitive",
@@ -201,7 +201,7 @@
       "maple.result.serialization.systemtextjson": {
         "type": "Project",
         "dependencies": {
-          "Maple.Result": "[3.0.0-rc.2, )"
+          "Maple.Result": "[3.0.0-rc.5, )"
         }
       }
     }
